@@ -1,0 +1,1 @@
+const ideas=["做一个只解决一个问题的小工具。","把今天学到的东西做成一个可运行的 demo。","给旧项目换一个更清晰的界面。","写下一个假设，然后用代码验证它。"];const button=document.querySelector("#ideaButton");const output=document.querySelector("#ideaOutput");button.addEventListener("click",()=>{output.textContent=ideas[Math.floor(Math.random()*ideas.length)];});
